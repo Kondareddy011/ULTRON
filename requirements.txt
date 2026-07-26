@@ -1,0 +1,10 @@
+google-genai
+deepgram-sdk
+edge-tts
+pygame
+playwright
+pyautogui
+python-dotenv
+psutil
+requests
+aiosqlite
