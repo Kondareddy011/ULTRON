@@ -6,3 +6,6 @@ __pycache__/
 input.wav
 response.mp3
 .vscode/
+database/*.db
+database/jarvis.db
+
